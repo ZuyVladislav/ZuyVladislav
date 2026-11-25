@@ -9,34 +9,33 @@
 ## Focus Areas
 
 - **AI Workflows & Document Automation** — structured LLM pipelines, tool calling, RAG, automated DOCX/PDF/XLSX/PPTX formatting & validation (`Doc Autopilot`, FastAPI, Pydantic, Typst).
-- **Full-Stack & Product Engineering** — web platforms, CRM/analytics integrations, Telegram bots, mobile & desktop clients (`Python`, `TS/React`, `Kotlin`, `C#/.NET`).
-- **Systems & Infrastructure** — zero-downtime Linux deployments, Nginx TLS, PostgreSQL backups, Docker Compose, monitoring, and **Rust** native modules (JNI/NDK crypto core & cross-platform tooling).
+- **Full-Stack & Product Engineering** — web platforms, CRM/analytics integrations, Telegram bots, mobile & desktop clients (`Python`, `TS/React`, `Kotlin`, `C#/.NET`, `Swift`).
+- **Systems & Infrastructure** — zero-downtime Linux deployments, Nginx TLS, PostgreSQL backups, Docker Compose, VictoriaMetrics/Grafana monitoring, and **Rust** native modules (JNI/NDK crypto core & cross-platform tooling).
 
 Selected commercial systems and production case studies are showcased at [vladislav-it.com](https://vladislav-it.com).
 
-## Core Engineering & Open Templates
+## Core Engineering & Open Source
 
 | Repository | Focus | Stack |
 | --- | --- | --- |
+| [antigravity-ru-localizer](https://github.com/ZuyVladislav/antigravity-ru-localizer) | Local static UI localizer and compatibility patcher for Google Antigravity | JavaScript, Node.js, Cross-platform CI |
+| [defense-copilot](https://github.com/ZuyVladislav/defense-copilot) | Local Windows dissertation defense assistant with streaming ASR (`faster-whisper`), native Telemost audio/window bridge, and second-screen UI | Python, C# / .NET, PowerShell |
 | [ai-workflow-backend](https://github.com/ZuyVladislav/ai-workflow-backend) | Production template for structured LLM workflows, PII masking, idempotent jobs, and CI | Python, FastAPI, Pydantic, PostgreSQL, Docker |
 | [ha-infra-blueprint](https://github.com/ZuyVladislav/ha-infra-blueprint) | Zero-downtime atomic symlink releases with rollback trap, WireGuard mesh audit, Nginx TLS, and PG backups | Bash, Python, Nginx, WireGuard, PostgreSQL |
-| [antigravity-ru-localizer](https://github.com/ZuyVladislav/antigravity-ru-localizer) | Local static UI localizer and compatibility patcher for Google Antigravity | JavaScript, Node.js, Cross-platform CI |
-| [adaptive-ipsec-overlay (Android / Rust)](https://github.com/Adaptive-Secure-Overlay/adaptive-ipsec-overlay/tree/main/platforms/android) | Android client prototype & native crypto/overlay core with JNI bindings | Kotlin, Rust (JNI/NDK), Gradle |
 | [peernet-calc](https://github.com/ZuyVladislav/peernet-calc) | Analytical network topology and relay metric calculator for overlay research | Python, PyQt5 |
 
 ---
 
-## Adaptive IPsec & Overlay Networking Lab
+## Adaptive Secure Overlay — Research & Open Networking Lab
 
-I also research and prototype routed IKE control-plane schemes where negotiation traverses selected intermediate nodes while ESP forwarding runs directly between endpoints once security associations are established.
+[![Adaptive Secure Overlay](assets/adaptive-secure-overlay-banner.png)](https://github.com/Adaptive-Secure-Overlay/adaptive-ipsec-overlay)
 
-All components are consolidated into a single public monorepo — [**Adaptive-Secure-Overlay/adaptive-ipsec-overlay**](https://github.com/Adaptive-Secure-Overlay/adaptive-ipsec-overlay) (shared core separated from per-OS implementations):
+Open-source doctoral research ecosystem exploring routed control-plane establishment through intermediate overlay nodes (`A -> X1 -> X2 -> B`) with direct encrypted data-plane forwarding between endpoints once security associations are established.
 
-| Module | Scope | Stack |
+### Public Research Repositories
+
+| Repository | Scope | Stack |
 | --- | --- | --- |
-| [`core/`](https://github.com/Adaptive-Secure-Overlay/adaptive-ipsec-overlay/tree/main/core) | Core routed IKE control-plane protocol, topology & state model | Python |
-| [`platforms/linux/`](https://github.com/Adaptive-Secure-Overlay/adaptive-ipsec-overlay/tree/main/platforms/linux) | Linux endpoint and intermediate-node deployment package | Python, strongSwan, nftables, systemd |
-| [`platforms/openwrt/`](https://github.com/Adaptive-Secure-Overlay/adaptive-ipsec-overlay/tree/main/platforms/openwrt) | OpenWRT router endpoint and intermediate relay package | Shell, strongSwan, nftables, init.d |
-| [`platforms/routeros7/`](https://github.com/Adaptive-Secure-Overlay/adaptive-ipsec-overlay/tree/main/platforms/routeros7) | MikroTik RouterOS 7 container profile for intermediate nodes | Docker, Python |
-| [`platforms/android/`](https://github.com/Adaptive-Secure-Overlay/adaptive-ipsec-overlay/tree/main/platforms/android) | Android client prototype and JNI native core | Kotlin, Rust (JNI/NDK), Gradle |
-| [`platforms/windows/`](https://github.com/Adaptive-Secure-Overlay/adaptive-ipsec-overlay/tree/main/platforms/windows) | Windows endpoint and service lifecycle prototype | C# / .NET |
+| [Adaptive-Secure-Overlay/adaptive-ipsec-overlay](https://github.com/Adaptive-Secure-Overlay/adaptive-ipsec-overlay) | Unified IPsec/IKE routed control-plane core (`universal_cascade`, Ed25519 signed trust registry, unit tests) and per-OS implementations (`Linux`, `OpenWRT`, `RouterOS 7`, `Android Rust JNI`, `Windows C#`) | Python, Rust (JNI/NDK), Kotlin, C# / .NET, strongSwan, nftables |
+| [Adaptive-Secure-Overlay/adaptive-wireguard-overlay](https://github.com/Adaptive-Secure-Overlay/adaptive-wireguard-overlay) | Routed WireGuard handshake overlay (`v0.2.0`), Ed25519 SSHSIG trust registry, and MCC E2E authentication & privacy tracks | Python, WireGuard, Ed25519 |
+| [Adaptive-Secure-Overlay/adaptive-overlay-experiments](https://github.com/Adaptive-Secure-Overlay/adaptive-overlay-experiments) | Reproducible EVE-NG test harnesses, cascade/threshold datasets, MCC masking schedules, and memory admission audits | Python, EVE-NG, CSV/JSON benchmarks |
