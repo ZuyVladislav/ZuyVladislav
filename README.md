@@ -18,14 +18,15 @@ Selected commercial systems and production case studies are showcased at [vladis
 
 | Repository | Focus | Stack |
 | --- | --- | --- |
+| [sysai-autopilot](https://github.com/ZuyVladislav/sysai-autopilot) | Zero-shell, Read-Only First AI Ops & endpoint sysadmin platform (Rust agent, Python brain, Ed25519 Policy-Gate, Telegram HITL, MCP server, multi-run evals) | Rust, Python, Ed25519, MCP, Telegram |
 | [macless-build](https://github.com/ZuyVladislav/macless-build) | Cross-compile & package native iOS (`.ipa`) and macOS (`.app` ARM64/x86_64) SwiftUI apps on Windows via WSL2 + Swift 6 + xtool (zero Mac required) | Python, Swift, WSL2, Bash, PowerShell |
 | [jz08c-v50-openwrt](https://github.com/ZuyVladislav/jz08c-v50-openwrt) | Linux 6.12 SPI4 display driver (`ST7735S wx144`), native `/dev/fb0` FreeType status daemon, fail-closed `nftables` kill-switch & USB route guard for Qualcomm MSM8916 pocket 4G routers | C, Linux Kernel / DTS, OpenWrt, nftables, PowerShell |
 | [typst-gost-thesis](https://github.com/ZuyVladislav/typst-gost-thesis) | Clean open-source Typst templates for Russian dissertations (GOST R 7.0.11 / 7.32) and scientific articles with bundled GOST R 7.0.5 CSL | Typst, CSL, BibTeX, GitHub Actions |
-| [antigravity-ru-localizer](https://github.com/ZuyVladislav/antigravity-ru-localizer) | Local static UI localizer and compatibility patcher for Google Antigravity | JavaScript, Node.js, Cross-platform CI |
+| [antigravity-ru-localizer](https://github.com/ZuyVladislav/antigravity-ru-localizer) | Local static Russian UI localizer for Google Antigravity with one-command SHA-256 verified installers for Windows, macOS, and Linux | JavaScript, Node.js, PowerShell, Bash, CI |
 | [defense-copilot](https://github.com/ZuyVladislav/defense-copilot) | Local Windows dissertation defense assistant with streaming ASR (`faster-whisper`), native Telemost audio/window bridge, and second-screen UI | Python, C# / .NET, PowerShell |
 | [ai-workflow-backend](https://github.com/ZuyVladislav/ai-workflow-backend) | Production template for structured LLM workflows, PII masking, idempotent jobs, and CI | Python, FastAPI, Pydantic, PostgreSQL, Docker |
 | [ha-infra-blueprint](https://github.com/ZuyVladislav/ha-infra-blueprint) | Zero-downtime atomic symlink releases with rollback trap, WireGuard mesh audit, Nginx TLS, and PG backups | Bash, Python, Nginx, WireGuard, PostgreSQL |
-| [peernet-calc](https://github.com/ZuyVladislav/peernet-calc) | Analytical network topology and relay metric calculator for overlay research | Python, PyQt5 |
+| [peernet-calc](https://github.com/ZuyVladislav/peernet-calc) | Cross-platform analytical calculator & Monte Carlo simulator for P2P, Tor/I2P, and multi-hop overlay VPN metrics | Rust, egui, WebAssembly |
 
 ---
 
