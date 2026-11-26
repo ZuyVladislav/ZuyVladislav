@@ -18,6 +18,7 @@ Selected commercial systems and production case studies are showcased at [vladis
 
 | Repository | Focus | Stack |
 | --- | --- | --- |
+| [apple-autopilot](https://github.com/ZuyVladislav/apple-autopilot) | Cross-compile & package native iOS (`.ipa`) and macOS (`.app` ARM64/x86_64) SwiftUI apps on Windows via WSL2 + Swift 6 + xtool (zero Mac required) | Python, Swift, WSL2, Bash, PowerShell |
 | [antigravity-ru-localizer](https://github.com/ZuyVladislav/antigravity-ru-localizer) | Local static UI localizer and compatibility patcher for Google Antigravity | JavaScript, Node.js, Cross-platform CI |
 | [defense-copilot](https://github.com/ZuyVladislav/defense-copilot) | Local Windows dissertation defense assistant with streaming ASR (`faster-whisper`), native Telemost audio/window bridge, and second-screen UI | Python, C# / .NET, PowerShell |
 | [ai-workflow-backend](https://github.com/ZuyVladislav/ai-workflow-backend) | Production template for structured LLM workflows, PII masking, idempotent jobs, and CI | Python, FastAPI, Pydantic, PostgreSQL, Docker |
