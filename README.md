@@ -6,6 +6,8 @@
 [![Telegram](https://img.shields.io/badge/Telegram-@vdzyuzin-26A5E4?style=for-the-badge)](https://t.me/vdzyuzin)
 [![Adaptive Secure Overlay](https://img.shields.io/badge/Org-Adaptive--Secure--Overlay-166534?style=for-the-badge)](https://github.com/Adaptive-Secure-Overlay)
 
+[![XERJ Corpus Hub contributor](https://hub.xerj.org/contributors/ZuyVladislav/badge.svg)](https://hub.xerj.org/contributors/ZuyVladislav)
+
 ## Focus Areas
 
 - **AI Workflows & Document Automation** — structured LLM pipelines, tool calling, RAG, automated DOCX/PDF/XLSX/PPTX formatting & validation (`Doc Autopilot`, FastAPI, Pydantic, Typst).
